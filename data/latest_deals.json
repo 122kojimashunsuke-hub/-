@@ -1,28 +1,11 @@
 {
-  "updated_at": "2026-11-30 05:13",
+  "updated_at": "2026-12-01 11:06",
   "stats": {
-    "total_detected": 1,
+    "total_detected": 0,
     "excluded_conditions": 0,
-    "recommended": 1,
-    "by_source": {
-      "三井のリハウス": 1
-    }
+    "recommended": 0,
+    "by_source": {}
   },
-  "properties": [
-    {
-      "name": "センチュリーフォレスト D棟",
-      "ward": "渋谷区",
-      "price": 29800,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 82.27,
-      "tsubo_price": 1197.4,
-      "deal_line": "2億8,010万円〜2億8,600万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E5%8C%BA%20%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A5%E3%83%AA%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AC%E3%82%B9%E3%83%88%20D%E6%A3%9F",
-      "source": "不明",
-      "detected_at": "11/30 04:03"
-    }
-  ],
+  "properties": [],
   "excluded": []
 }
