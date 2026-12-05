@@ -1,14 +1,154 @@
 {
-  "updated_at": "2026-12-04 12:30",
+  "updated_at": "2026-12-05 04:04",
   "stats": {
-    "total_detected": 30,
-    "excluded_conditions": 1,
-    "recommended": 28,
+    "total_detected": 20,
+    "excluded_conditions": 0,
+    "recommended": 20,
     "by_source": {
-      "三井のリハウス": 30
+      "三井のリハウス": 20
     }
   },
   "properties": [
+    {
+      "name": "ライオンズ千代田岩本町ミレス",
+      "ward": "千代田区",
+      "price": 8998,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 43.15,
+      "tsubo_price": 689.3,
+      "deal_line": "8,450万円〜8,630万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%82%BA%E5%8D%83%E4%BB%A3%E7%94%B0%E5%B2%A9%E6%9C%AC%E7%94%BA%E3%83%9F%E3%83%AC%E3%82%B9",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
+    {
+      "name": "リビオレゾン大手町",
+      "ward": "千代田区",
+      "price": 9990,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 40.63,
+      "tsubo_price": 812.8,
+      "deal_line": "9,390万円〜9,590万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%83%AA%E3%83%93%E3%82%AA%E3%83%AC%E3%82%BE%E3%83%B3%E5%A4%A7%E6%89%8B%E7%94%BA",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
+    {
+      "name": "クラッシィハウス大手町ザ・スイート",
+      "ward": "千代田区",
+      "price": 19300,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 59.43,
+      "tsubo_price": 1073.6,
+      "deal_line": "1億8,140万円〜1億8,520万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%82%A3%E3%83%8F%E3%82%A6%E3%82%B9%E5%A4%A7%E6%89%8B%E7%94%BA%E3%82%B6%E3%83%BB%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%88",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
+    {
+      "name": "プラウド千代田淡路町",
+      "ward": "千代田区",
+      "price": 8380,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 40.43,
+      "tsubo_price": 685.2,
+      "deal_line": "7,870万円〜8,040万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%83%97%E3%83%A9%E3%82%A6%E3%83%89%E5%8D%83%E4%BB%A3%E7%94%B0%E6%B7%A1%E8%B7%AF%E7%94%BA",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
+    {
+      "name": "GREENPARK千代田淡路町",
+      "ward": "千代田区",
+      "price": 12990,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 54.79,
+      "tsubo_price": 783.8,
+      "deal_line": "1億2,210万円〜1億2,470万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20GREENPARK%E5%8D%83%E4%BB%A3%E7%94%B0%E6%B7%A1%E8%B7%AF%E7%94%BA",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
+    {
+      "name": "五番町マンション",
+      "ward": "千代田区",
+      "price": 14300,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 58.31,
+      "tsubo_price": 810.7,
+      "deal_line": "1億3,440万円〜1億3,720万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E4%BA%94%E7%95%AA%E7%94%BA%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
+    {
+      "name": "プラウドタワー千代田富士見",
+      "ward": "千代田区",
+      "price": 15500,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 51.42,
+      "tsubo_price": 996.5,
+      "deal_line": "1億4,570万円〜1億4,880万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%83%97%E3%83%A9%E3%82%A6%E3%83%89%E3%82%BF%E3%83%AF%E3%83%BC%E5%8D%83%E4%BB%A3%E7%94%B0%E5%AF%8C%E5%A3%AB%E8%A6%8B",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
+    {
+      "name": "勝どきビュータワー",
+      "ward": "中央区",
+      "price": 8990,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 44.62,
+      "tsubo_price": 666.0,
+      "deal_line": "8,450万円〜8,630万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E5%8B%9D%E3%81%A9%E3%81%8D%E3%83%93%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%AF%E3%83%BC",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
+    {
+      "name": "勝どきビュータワー",
+      "ward": "中央区",
+      "price": 12990,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 54.68,
+      "tsubo_price": 785.3,
+      "deal_line": "1億2,210万円〜1億2,470万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E5%8B%9D%E3%81%A9%E3%81%8D%E3%83%93%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%AF%E3%83%BC",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
+    {
+      "name": "パークタワー勝どきサウス",
+      "ward": "中央区",
+      "price": 18500,
+      "previous_price": null,
+      "price_drop": "不明",
+      "gap_rate": "不明",
+      "area": 74.96,
+      "tsubo_price": 815.9,
+      "deal_line": "1億7,390万円〜1億7,760万円",
+      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%83%91%E3%83%BC%E3%82%AF%E3%82%BF%E3%83%AF%E3%83%BC%E5%8B%9D%E3%81%A9%E3%81%8D%E3%82%B5%E3%82%A6%E3%82%B9",
+      "source": "不明",
+      "detected_at": "12/05 03:15"
+    },
     {
       "name": "東京レジデンス",
       "ward": "千代田区",
@@ -21,7 +161,7 @@
       "deal_line": "1億3,150万円〜1億3,430万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E6%9D%B1%E4%BA%AC%E3%83%AC%E3%82%B8%E3%83%87%E3%83%B3%E3%82%B9",
       "source": "不明",
-      "detected_at": "12/04 11:11"
+      "detected_at": "12/05 03:18"
     },
     {
       "name": "グラントゥルース神田岩本町",
@@ -35,7 +175,7 @@
       "deal_line": "7,210万円〜7,370万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%88%E3%82%A5%E3%83%AB%E3%83%BC%E3%82%B9%E7%A5%9E%E7%94%B0%E5%B2%A9%E6%9C%AC%E7%94%BA",
       "source": "不明",
-      "detected_at": "12/04 11:11"
+      "detected_at": "12/05 03:18"
     },
     {
       "name": "九段坂ハウス",
@@ -49,7 +189,7 @@
       "deal_line": "3億2,140万円〜3億2,830万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E4%B9%9D%E6%AE%B5%E5%9D%82%E3%83%8F%E3%82%A6%E3%82%B9",
       "source": "不明",
-      "detected_at": "12/04 11:11"
+      "detected_at": "12/05 03:18"
     },
     {
       "name": "プラウド九段南",
@@ -63,7 +203,7 @@
       "deal_line": "1億5,030万円〜1億5,350万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%83%97%E3%83%A9%E3%82%A6%E3%83%89%E4%B9%9D%E6%AE%B5%E5%8D%97",
       "source": "不明",
-      "detected_at": "12/04 11:11"
+      "detected_at": "12/05 03:18"
     },
     {
       "name": "プラハ東京八丁堀",
@@ -77,7 +217,7 @@
       "deal_line": "9,390万円〜9,590万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%83%97%E3%83%A9%E3%83%8F%E6%9D%B1%E4%BA%AC%E5%85%AB%E4%B8%81%E5%A0%80",
       "source": "不明",
-      "detected_at": "12/04 11:11"
+      "detected_at": "12/05 03:18"
     },
     {
       "name": "パークタワー勝どきサウス",
@@ -91,7 +231,7 @@
       "deal_line": "2億4,150万円〜2億4,670万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%83%91%E3%83%BC%E3%82%AF%E3%82%BF%E3%83%AF%E3%83%BC%E5%8B%9D%E3%81%A9%E3%81%8D%E3%82%B5%E3%82%A6%E3%82%B9",
       "source": "不明",
-      "detected_at": "12/04 11:11"
+      "detected_at": "12/05 03:18"
     },
     {
       "name": "パークタワー勝どきサウス",
@@ -105,7 +245,7 @@
       "deal_line": "1億6,430万円〜1億6,780万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%83%91%E3%83%BC%E3%82%AF%E3%82%BF%E3%83%AF%E3%83%BC%E5%8B%9D%E3%81%A9%E3%81%8D%E3%82%B5%E3%82%A6%E3%82%B9",
       "source": "不明",
-      "detected_at": "12/04 11:11"
+      "detected_at": "12/05 03:18"
     },
     {
       "name": "パークタワー勝どきミッド",
@@ -119,7 +259,7 @@
       "deal_line": "1億6,900万円〜1億7,260万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%83%91%E3%83%BC%E3%82%AF%E3%82%BF%E3%83%AF%E3%83%BC%E5%8B%9D%E3%81%A9%E3%81%8D%E3%83%9F%E3%83%83%E3%83%89",
       "source": "不明",
-      "detected_at": "12/04 11:11"
+      "detected_at": "12/05 03:18"
     },
     {
       "name": "パークタワー勝どきミッド",
@@ -133,7 +273,7 @@
       "deal_line": "1億2,660万円〜1億2,930万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%83%91%E3%83%BC%E3%82%AF%E3%82%BF%E3%83%AF%E3%83%BC%E5%8B%9D%E3%81%A9%E3%81%8D%E3%83%9F%E3%83%83%E3%83%89",
       "source": "不明",
-      "detected_at": "12/04 11:11"
+      "detected_at": "12/05 03:18"
     },
     {
       "name": "グランドシティタワー月島",
@@ -147,269 +287,8 @@
       "deal_line": "1億8,610万円〜1億9,000万円",
       "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B7%E3%83%86%E3%82%A3%E3%82%BF%E3%83%AF%E3%83%BC%E6%9C%88%E5%B3%B6",
       "source": "不明",
-      "detected_at": "12/04 11:11"
-    },
-    {
-      "name": "ジオ一番町",
-      "ward": "千代田区",
-      "price": 19280,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 57.29,
-      "tsubo_price": 1112.5,
-      "deal_line": "1億8,120万円〜1億8,500万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%82%B8%E3%82%AA%E4%B8%80%E7%95%AA%E7%94%BA",
-      "source": "不明",
-      "detected_at": "12/04 11:27"
-    },
-    {
-      "name": "ブランズ ザ・ハウス 一番町",
-      "ward": "千代田区",
-      "price": 75800,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 137.29,
-      "tsubo_price": 1825.2,
-      "deal_line": "7億1,250万円〜7億2,760万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%83%96%E3%83%A9%E3%83%B3%E3%82%BA%20%E3%82%B6%E3%83%BB%E3%83%8F%E3%82%A6%E3%82%B9%20%E4%B8%80%E7%95%AA%E7%94%BA",
-      "source": "不明",
-      "detected_at": "12/04 11:27"
-    },
-    {
-      "name": "ルネ神田和泉町",
-      "ward": "千代田区",
-      "price": 10999,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 53.44,
-      "tsubo_price": 680.4,
-      "deal_line": "1億330万円〜1億550万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%83%AB%E3%83%8D%E7%A5%9E%E7%94%B0%E5%92%8C%E6%B3%89%E7%94%BA",
-      "source": "不明",
-      "detected_at": "12/04 11:27"
-    },
-    {
-      "name": "ライオンズステーションプラザ半蔵門",
-      "ward": "千代田区",
-      "price": 9999,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 58.45,
-      "tsubo_price": 565.5,
-      "deal_line": "9,390万円〜9,590万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%82%BA%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E5%8D%8A%E8%94%B5%E9%96%80",
-      "source": "不明",
-      "detected_at": "12/04 11:27"
-    },
-    {
-      "name": "DUARES千代田三崎町",
-      "ward": "千代田区",
-      "price": 9499,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 47.48,
-      "tsubo_price": 661.4,
-      "deal_line": "8,920万円〜9,110万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20DUARES%E5%8D%83%E4%BB%A3%E7%94%B0%E4%B8%89%E5%B4%8E%E7%94%BA",
-      "source": "不明",
-      "detected_at": "12/04 11:27"
-    },
-    {
-      "name": "勝どきビュータワー",
-      "ward": "中央区",
-      "price": 15800,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 82.25,
-      "tsubo_price": 635.0,
-      "deal_line": "1億4,850万円〜1億5,160万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E5%8B%9D%E3%81%A9%E3%81%8D%E3%83%93%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%AF%E3%83%BC",
-      "source": "不明",
-      "detected_at": "12/04 11:27"
-    },
-    {
-      "name": "勝どきザ・タワー",
-      "ward": "中央区",
-      "price": 11280,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 56.87,
-      "tsubo_price": 655.7,
-      "deal_line": "1億600万円〜1億820万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E5%8B%9D%E3%81%A9%E3%81%8D%E3%82%B6%E3%83%BB%E3%82%BF%E3%83%AF%E3%83%BC",
-      "source": "不明",
-      "detected_at": "12/04 11:27"
-    },
-    {
-      "name": "アイ・マークタワー",
-      "ward": "中央区",
-      "price": 14548,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 74.88,
-      "tsubo_price": 642.3,
-      "deal_line": "1億3,670万円〜1億3,960万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%82%A2%E3%82%A4%E3%83%BB%E3%83%9E%E3%83%BC%E3%82%AF%E3%82%BF%E3%83%AF%E3%83%BC",
-      "source": "不明",
-      "detected_at": "12/04 11:27"
-    },
-    {
-      "name": "三番町パークテラス桜苑",
-      "ward": "千代田区",
-      "price": 69800,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 118.06,
-      "tsubo_price": 1954.5,
-      "deal_line": "6億5,610万円〜6億7,000万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E4%B8%89%E7%95%AA%E7%94%BA%E3%83%91%E3%83%BC%E3%82%AF%E3%83%86%E3%83%A9%E3%82%B9%E6%A1%9C%E8%8B%91",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
-    },
-    {
-      "name": "パークコートザ・三番町ハウス",
-      "ward": "千代田区",
-      "price": 17980,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 71.11,
-      "tsubo_price": 835.9,
-      "deal_line": "1億6,900万円〜1億7,260万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B3%E3%83%BC%E3%83%88%E3%82%B6%E3%83%BB%E4%B8%89%E7%95%AA%E7%94%BA%E3%83%8F%E3%82%A6%E3%82%B9",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
-    },
-    {
-      "name": "Brillia二番町",
-      "ward": "千代田区",
-      "price": 59800,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 104.12,
-      "tsubo_price": 1898.6,
-      "deal_line": "5億6,210万円〜5億7,400万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%20Brillia%E4%BA%8C%E7%95%AA%E7%94%BA",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
-    },
-    {
-      "name": "勝どきビュータワー",
-      "ward": "中央区",
-      "price": 7350,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 44.62,
-      "tsubo_price": 544.5,
-      "deal_line": "6,900万円〜7,050万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E5%8B%9D%E3%81%A9%E3%81%8D%E3%83%93%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%AF%E3%83%BC",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
-    },
-    {
-      "name": "パークタワー勝どきサウス",
-      "ward": "中央区",
-      "price": 14000,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 62.54,
-      "tsubo_price": 740.0,
-      "deal_line": "1億3,160万円〜1億3,440万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%83%91%E3%83%BC%E3%82%AF%E3%82%BF%E3%83%AF%E3%83%BC%E5%8B%9D%E3%81%A9%E3%81%8D%E3%82%B5%E3%82%A6%E3%82%B9",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
-    },
-    {
-      "name": "プラネ勝どき",
-      "ward": "中央区",
-      "price": 8800,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 57.7,
-      "tsubo_price": 504.2,
-      "deal_line": "8,270万円〜8,440万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%83%97%E3%83%A9%E3%83%8D%E5%8B%9D%E3%81%A9%E3%81%8D",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
-    },
-    {
-      "name": "東京ミッドベイ勝どき",
-      "ward": "中央区",
-      "price": 10480,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 77.9,
-      "tsubo_price": 444.7,
-      "deal_line": "9,850万円〜1億60万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%83%E3%83%89%E3%83%99%E3%82%A4%E5%8B%9D%E3%81%A9%E3%81%8D",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
-    },
-    {
-      "name": "勝どきザ・タワー",
-      "ward": "中央区",
-      "price": 11480,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 58.98,
-      "tsubo_price": 643.4,
-      "deal_line": "1億790万円〜1億1,020万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E5%8B%9D%E3%81%A9%E3%81%8D%E3%82%B6%E3%83%BB%E3%82%BF%E3%83%AF%E3%83%BC",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
-    },
-    {
-      "name": "ピアース東京インプレイス",
-      "ward": "中央区",
-      "price": 10999,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 56.4,
-      "tsubo_price": 644.7,
-      "deal_line": "1億330万円〜1億550万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20%E3%83%94%E3%82%A2%E3%83%BC%E3%82%B9%E6%9D%B1%E4%BA%AC%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
-    },
-    {
-      "name": "MID TOWER GRAND",
-      "ward": "中央区",
-      "price": 17480,
-      "previous_price": null,
-      "price_drop": "不明",
-      "gap_rate": "不明",
-      "area": 69.49,
-      "tsubo_price": 831.6,
-      "deal_line": "1億6,430万円〜1億6,780万円",
-      "google_map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%A4%AE%E5%8C%BA%20MID%20TOWER%20GRAND",
-      "source": "不明",
-      "detected_at": "12/04 11:37"
+      "detected_at": "12/05 03:18"
     }
   ],
-  "excluded": [
-    {
-      "name": "ダイアパレス水道橋",
-      "ward": "千代田区",
-      "price": 6799,
-      "area": 36.67,
-      "source": "不明",
-      "reason": "専有面積基準外 (36.67㎡ < 40㎡)"
-    }
-  ]
+  "excluded": []
 }
